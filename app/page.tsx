@@ -3,24 +3,32 @@ import HomeClient from "./components/HomeClient";
 export default function Page() {
   return (
     <>
-      {/* SEO контент в серверном компоненте */}
       <div className="sr-only">
-        <h1>CircuitLabs - Quantum Resistant Blockchain Solutions</h1>
-        <p>Build secure blockchains with zero-knowledge proofs and quantum-resistant cryptography. Advanced security for Web3 and decentralized systems.</p>
-        <h2>Quantum Cryptography Research & Development</h2>
-        <p>We specialize in post-quantum encryption, zero-knowledge proof systems, and quantum-resistant blockchain protocols for next-generation Web3 security.</p>
-        <h3>Our Blockchain Security Services</h3>
+        <h1>
+          Circuit Labs | Quantum Security, Cryptography & Advanced Engineering
+        </h1>
+        <p>
+          Circuit Labs develops quantum-security technologies, cryptographic
+          protocols, confidential computing solutions and high-performance
+          distributed systems for enterprises and financial institutions.
+        </p>
+        <h2>Quantum Security & Cryptographic Engineering</h2>
+        <p>
+          Specialised expertise in quantum key distribution integration,
+          post-quantum cryptography, confidential computing and security-critical
+          systems for banks, telecoms and enterprise infrastructure.
+        </p>
+        <h3>Focus areas</h3>
         <ul>
-          <li>Quantum-Resistant Blockchain Development</li>
-          <li>Zero-Knowledge Proof Systems Implementation</li>
-          <li>Post-Quantum Cryptography Solutions</li>
-          <li>Blockchain Security Audits and Penetration Testing</li>
-          <li>Web3 Infrastructure and Decentralized Systems</li>
-          <li>Cryptographic Protocol Design and Analysis</li>
+          <li>Quantum Last Mile and QKD integration</li>
+          <li>Post-quantum readiness and cryptographic migration</li>
+          <li>Confidential computing and hardware-backed security</li>
+          <li>Financial and trading infrastructure engineering</li>
+          <li>Distributed systems and protocol engineering</li>
+          <li>Technical advisory and research services</li>
         </ul>
       </div>
-      
-      {/* Клиентская часть с анимациями */}
+
       <HomeClient />
     </>
   );

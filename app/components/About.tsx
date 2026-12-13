@@ -1,38 +1,52 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Section from "./Section";
 
 export default function About() {
   return (
-    <section id="about" className="relative min-h-screen w-full flex flex-col items-center justify-center px-6 md:px-12 py-24 bg-[#0a0c16]">
-      <div className="max-w-4xl w-full">
-        <motion.h2
-          initial={{ opacity: 0, x: -50 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8 }}
-          className="text-4xl md:text-5xl font-orbitron mb-6 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent"
-        >
-          About
-        </motion.h2>
-
+    <Section id="about" title="About Circuit Labs" narrow>
+      <div className="space-y-5 text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed">
         <motion.p
-          initial={{ opacity: 0, x: -50 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8, delay: 0.3 }}
-          className="text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed"
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
         >
-          <span className="text-blue-400 font-semibold">Mission:</span> <span className="text-blue-400 font-semibold">Empower</span> users to take control of their <span className="text-cyan-400 font-semibold">quantum resistant</span> future. <span className="text-blue-400 font-semibold">Protect</span> your funds and your <span className="text-cyan-400 font-semibold">identify</span>.
+          Circuit Labs is an independent engineering and research company
+          specialising in{" "}
+          <span className="text-cyan-400">quantum security</span>, cryptographic
+          protocols, confidential computing and high-performance distributed
+          infrastructure.
         </motion.p>
-
         <motion.p
-          initial={{ opacity: 0, x: -50 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8, delay: 0.5 }}
-          className="text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed mt-4"
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.1 }}
         >
-          <span className="text-blue-400 font-semibold">How:</span> Build a <span className="text-blue-400 font-semibold">suite of tools</span> that seamlessly provide <span className="text-cyan-400 font-semibold">quantum level security</span> across <span className="text-blue-400 font-semibold">multiple blockchains</span>.
+          Our team combines scientific backgrounds in physics and business
+          informatics with extensive experience developing production-grade
+          software, financial infrastructure and security-critical systems.
+        </motion.p>
+        <motion.p
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+        >
+          We provide specialised engineering expertise across the entire
+          development lifecycle, from research and architecture to
+          implementation and production deployment.
+        </motion.p>
+        <motion.p
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.3 }}
+        >
+          Alongside our engineering engagements, we develop proprietary
+          technologies addressing emerging challenges in{" "}
+          <span className="text-blue-400">quantum-secure communications</span>{" "}
+          and cryptographic infrastructure.
         </motion.p>
       </div>
-    </section>
+    </Section>
   );
 }

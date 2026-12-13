@@ -48,10 +48,11 @@ export default function Footer() {
       >
         <div className="text-center md:text-left">
           <h3 className="font-orbitron text-3xl bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent">
-            Get in Touch
+            Contact
           </h3>
           <p className="text-gray-400 text-sm md:text-base mt-2">
-            Have a project in mind? <span className="text-blue-400">Send us a message.</span>
+            Discuss quantum-security pilots, engineering engagements or advisory work.{" "}
+            <span className="text-blue-400">Send us a message.</span>
           </p>
         </div>
 
