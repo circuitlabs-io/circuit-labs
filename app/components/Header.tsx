@@ -20,7 +20,7 @@ const Header = () => {
       <div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-2">
         <div className="flex items-center space-x-3">
           <img
-            src="/LogoCircuit.png"
+            src="/circuit-labs-logo.svg"
             alt="Circuit Labs logo"
             width={60}
             height={60}
