@@ -8,9 +8,8 @@
   /* Шрифты */
   --font-sans: 'Inter', sans-serif;
   --font-orbitron: 'Orbitron', sans-serif;
-  --font-roboto: 'Roboto', sans-serif;
   --font-lora: 'Lora', serif;
-  --font-mono: 'Fira Code', monospace;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 /* Тёмная тема */
@@ -34,7 +33,6 @@ body {
 /* Классы для любых шрифтов */
 .font-sans { font-family: var(--font-sans); }
 .font-orbitron { font-family: var(--font-orbitron); }
-.font-roboto { font-family: var(--font-roboto); }
 .font-lora { font-family: var(--font-lora); }
 .font-mono { font-family: var(--font-mono); }
 

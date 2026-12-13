@@ -4,59 +4,39 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { blogPosts } from "../blog/posts";
+import Section from "./Section";
 
 export default function Blog() {
   return (
-    <div id="blog" className="min-h-screen p-4 md:p-8 pt-20 md:pt-34">
-      <div className="max-w-4xl mx-auto">
-        <div className="text-center mb-10 md:mb-14">
-          <motion.h2
-            initial={{ opacity: 0, y: -20 }}
+    <Section id="publications" title="Publications">
+      <div className="flex flex-col gap-6">
+        {blogPosts.map((post) => (
+          <motion.article
+            key={post.slug}
+            initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="text-4xl md:text-5xl font-orbitron mb-4 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent"
+            transition={{ duration: 0.6 }}
+            className="rounded-2xl border border-white/15 bg-white/5 backdrop-blur-lg p-6 md:p-8 hover:border-cyan-400/60 transition-colors"
           >
-            Blog
-          </motion.h2>
-          <motion.p
-            initial={{ opacity: 0, y: -10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-base md:text-xl text-gray-300 px-4"
-          >
-            Notes from the Circuit Labs team on cryptography, privacy, and the systems we build.
-          </motion.p>
-        </div>
-
-        <div className="flex flex-col gap-6">
-          {blogPosts.map((post) => (
-            <motion.article
-              key={post.slug}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              className="rounded-2xl border border-white/15 bg-white/5 backdrop-blur-lg p-6 md:p-8 hover:border-cyan-400/60 transition-colors"
-            >
-              <h3 className="font-lora text-2xl md:text-3xl mb-3 font-medium tracking-tight">
-                <Link
-                  href={`/blog/${post.slug}`}
-                  className="text-[#d5dee8] hover:text-[#e8eef5] transition-colors"
-                >
-                  {post.title}
-                </Link>
-              </h3>
-              <p className="text-[#8fa0b5] leading-relaxed mb-5">{post.excerpt}</p>
+            <h3 className="font-lora text-2xl md:text-3xl mb-3 font-medium tracking-tight">
               <Link
                 href={`/blog/${post.slug}`}
-                className="inline-flex items-center gap-2 text-[#7eb8c9] hover:text-[#9fd0dd] text-sm font-medium"
+                className="text-[#d5dee8] hover:text-[#e8eef5] transition-colors"
               >
-                Read post
-                <ArrowRight className="w-4 h-4" />
+                {post.title}
               </Link>
-            </motion.article>
-          ))}
-        </div>
+            </h3>
+            <p className="text-[#8fa0b5] leading-relaxed mb-5">{post.excerpt}</p>
+            <Link
+              href={`/blog/${post.slug}`}
+              className="inline-flex items-center gap-2 text-[#7eb8c9] hover:text-[#9fd0dd] text-sm font-medium"
+            >
+              Read post
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </motion.article>
+        ))}
       </div>
-    </div>
+    </Section>
   );
 }

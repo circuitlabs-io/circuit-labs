@@ -478,7 +478,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "zcash-names-tee",
-    title: "A fantastic TEE use case: Zcash Names.",
+    title: "Confidential Computing for Zcash Names",
     excerpt:
       "For the past eight weeks, Circuit Labs has been co-developing the Zcash Names protocol. Here is what we learned, and why the protocol leads so naturally to the use of a TEE.",
     sections: [

@@ -1,67 +1,52 @@
 "use client";
 
-import { motion, AnimatePresence } from "framer-motion";
-import { useState, useEffect } from "react";
+import { motion } from "framer-motion";
+import { CtaLink } from "./Section";
 
 export default function Main() {
-  const [currentWord, setCurrentWord] = useState(0);
-  const [isMobile, setIsMobile] = useState(false);
-  
-  const words = ["Secure blockchains", "Zk proofs", "Quantum resistance"];
-
-  useEffect(() => {
-    const checkMobile = () => setIsMobile(window.innerWidth < 768);
-    checkMobile();
-    window.addEventListener("resize", checkMobile);
-
-    const interval = setInterval(() => {
-      setCurrentWord(prev => (prev + 1) % words.length);
-    }, 3000);
-
-    return () => {
-      clearInterval(interval);
-      window.removeEventListener("resize", checkMobile);
-    };
-  }, []); // ✅ пустой массив зависимостей
-
   return (
     <section
       id="home"
-      className="relative min-h-screen w-full flex items-center justify-center md:justify-start px-6 md:px-12 py-24 bg-[#0a0c16]"
+      className="relative min-h-[85vh] w-full scroll-mt-24 px-6 md:px-12 py-28 bg-[#0a0c16] flex items-center"
     >
-      <motion.div
-        initial={{ opacity: 0, x: -50 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.8 }}
-        className="flex flex-col max-w-lg w-full md:ml-[15%]"
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 overflow-hidden"
       >
-        <h2 className="text-4xl sm:text-5xl md:text-6xl mb-6 leading-tight font-orbitron">
-          <span className="block">Build the future</span>
-          <span className="flex items-baseline gap-2">
-            <span>of</span>
-            <AnimatePresence mode="wait">
-              <motion.span
-                key={currentWord}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -20 }}
-                transition={{ duration: 0.8, ease: "easeInOut" }}
-                style={{
-                  fontSize: isMobile ? "clamp(1.5rem, 5vw, 2.5rem)" : "clamp(2.5rem, 5vw, 3rem)"
-                }}
-                className={`font-bold text-blue-400 ${isMobile ? "whitespace-normal break-words" : "whitespace-nowrap"}`}
-              >
-                {words[currentWord]}
-              </motion.span>
-            </AnimatePresence>
-          </span>
-        </h2>
+        <div className="absolute -top-24 right-[-10%] h-[420px] w-[420px] rounded-full bg-cyan-500/5 blur-3xl" />
+        <div className="absolute bottom-10 left-[-5%] h-[320px] w-[320px] rounded-full bg-blue-600/10 blur-3xl" />
+      </div>
 
-        <p className="text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed">
-          Pioneering the next generation of decentralized systems with{" "}
-          <span className="text-blue-400">advanced cryptography</span> and{" "}
-          <span className="text-cyan-400">quantum-resistant security</span>.
+      <motion.div
+        initial={{ opacity: 0, y: 24 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8 }}
+        className="relative mx-auto w-full max-w-6xl"
+      >
+        <h1 className="max-w-4xl text-3xl sm:text-5xl md:text-6xl mb-6 leading-tight font-orbitron text-[#e8eef8]">
+          Engineering the next generation of{" "}
+          <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+            secure infrastructure
+          </span>
+          .
+        </h1>
+
+        <p className="text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed max-w-3xl mb-5">
+          Circuit Labs is an independent engineering and research company
+          specialising in cryptography, quantum security and high-performance
+          distributed systems.
         </p>
+
+        <p className="text-gray-400 text-base md:text-lg leading-relaxed max-w-3xl">
+          We combine scientific expertise with production engineering experience
+          across financial, enterprise and decentralised infrastructure.
+        </p>
+
+        <div className="mt-8">
+          <CtaLink href="/#contact" variant="secondary">
+            Get in Touch
+          </CtaLink>
+        </div>
       </motion.div>
     </section>
   );

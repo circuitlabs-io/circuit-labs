@@ -159,10 +159,10 @@ export default async function BlogPostPage({ params }: Props) {
       <main className="flex-1 w-full pt-24 md:pt-32 pb-16 px-6 md:px-12">
         <article className="max-w-3xl mx-auto">
           <Link
-            href="/#blog"
+            href="/#publications"
             className="text-sm text-[#7a9eab] hover:text-[#9fc0cc] transition-colors"
           >
-            ← Back to blog
+            ← Back to publications
           </Link>
           <h1 className="font-lora text-3xl sm:text-4xl md:text-[2.75rem] leading-snug mt-6 mb-4 text-[#d5dee8] font-medium tracking-tight">
             {post.title}
