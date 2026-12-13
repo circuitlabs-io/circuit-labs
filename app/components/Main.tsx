@@ -7,7 +7,7 @@ export default function Main() {
   return (
     <section
       id="home"
-      className="relative min-h-screen w-full flex items-center justify-center md:justify-start px-6 md:px-12 py-28 bg-[#0a0c16]"
+      className="relative min-h-[85vh] w-full scroll-mt-24 px-6 md:px-12 py-28 bg-[#0a0c16] flex items-center"
     >
       <div
         aria-hidden
@@ -18,16 +18,12 @@ export default function Main() {
       </div>
 
       <motion.div
-        initial={{ opacity: 0, x: -40 }}
-        animate={{ opacity: 1, x: 0 }}
+        initial={{ opacity: 0, y: 24 }}
+        animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
-        className="relative flex flex-col max-w-2xl w-full md:ml-[10%]"
+        className="relative mx-auto w-full max-w-6xl"
       >
-        <p className="font-orbitron text-[11px] sm:text-xs tracking-[0.22em] text-cyan-400/80 uppercase mb-5">
-          Quantum Security · Cryptography · Systems Engineering
-        </p>
-
-        <h1 className="text-3xl sm:text-5xl md:text-6xl mb-6 leading-tight font-orbitron text-[#e8eef8]">
+        <h1 className="max-w-4xl text-3xl sm:text-5xl md:text-6xl mb-6 leading-tight font-orbitron text-[#e8eef8]">
           Engineering the next generation of{" "}
           <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
             secure infrastructure
@@ -35,18 +31,20 @@ export default function Main() {
           .
         </h1>
 
-        <p className="text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed max-w-xl">
-          We develop quantum-secure technologies, cryptographic protocols and
-          high-performance distributed systems for enterprises, financial
-          institutions and decentralised networks.
+        <p className="text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed max-w-3xl mb-5">
+          Circuit Labs is an independent engineering and research company
+          specialising in cryptography, quantum security and high-performance
+          distributed systems.
         </p>
 
-        <div className="mt-8 flex flex-wrap gap-3">
-          <CtaLink href="/#quantum-security" variant="primary">
-            Quantum Security
-          </CtaLink>
-          <CtaLink href="/#expertise" variant="secondary">
-            Engineering Services
+        <p className="text-gray-400 text-base md:text-lg leading-relaxed max-w-3xl">
+          We combine scientific expertise with production engineering experience
+          across financial, enterprise and decentralised infrastructure.
+        </p>
+
+        <div className="mt-8">
+          <CtaLink href="/#contact" variant="secondary">
+            Get in Touch
           </CtaLink>
         </div>
       </motion.div>

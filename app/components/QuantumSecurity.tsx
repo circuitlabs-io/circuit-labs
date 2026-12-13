@@ -3,15 +3,6 @@
 import { motion } from "framer-motion";
 import Section, { CtaLink } from "./Section";
 
-const focus = [
-  "Quantum key distribution integration",
-  "Hardware-backed endpoint security",
-  "Secure cryptographic key provisioning",
-  "Enterprise authentication and communications",
-  "Cryptographic agility",
-  "Protection against harvest-now, decrypt-later threats",
-];
-
 function PipelineIllustration() {
   const nodes = [
     "Quantum Key Distribution Infrastructure",
@@ -84,62 +75,16 @@ export default function QuantumSecurity() {
       title="Quantum Last Mile"
       subtitle="Quantum hardware-backed session keys for high-value enterprise devices."
     >
-      <div className="grid lg:grid-cols-[1.2fr_0.8fr] gap-10">
-        <div>
-          <p className="text-gray-300 text-base md:text-lg leading-relaxed mb-4">
-            Quantum Last Mile connects quantum key distribution infrastructure
-            with enterprise devices, applications and authentication systems.
-          </p>
-          <p className="text-gray-300 text-base md:text-lg leading-relaxed mb-6">
-            Our technology is designed to extend the security benefits of
-            quantum-generated cryptographic keys beyond dedicated optical
-            networks, enabling their integration into existing enterprise
-            infrastructure.
-          </p>
+      <p className="text-gray-300 text-base md:text-lg leading-relaxed max-w-3xl mb-6">
+        Extending the benefits of quantum key distribution to enterprise
+        applications, devices and authentication systems. Currently in
+        development.
+      </p>
 
-          <div className="flex flex-wrap items-center gap-3 mb-8">
-            <span className="inline-flex items-center rounded-md border border-amber-400/35 bg-amber-500/10 px-3 py-1 text-xs font-orbitron uppercase tracking-wide text-amber-300">
-              In development
-            </span>
-            <CtaLink href="/#contact" variant="primary">
-              Pilot & Technology Partnerships
-            </CtaLink>
-          </div>
-
-          <h3 className="font-orbitron text-lg text-[#d5dee8] mb-4">
-            Technology focus
-          </h3>
-          <ul className="grid sm:grid-cols-2 gap-3">
-            {focus.map((item) => (
-              <li
-                key={item}
-                className="flex gap-2 text-sm md:text-base text-gray-300"
-              >
-                <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400" />
-                <span>{item}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        <motion.div
-          initial={{ opacity: 0, scale: 0.97 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.6 }}
-          className="rounded-2xl border border-blue-500/20 bg-gradient-to-b from-[#12162a] to-[#0a0c16] p-6 flex flex-col justify-center"
-        >
-          <p className="font-orbitron text-xs tracking-[0.18em] uppercase text-blue-300/80 mb-3">
-            Flagship technology
-          </p>
-          <p className="text-[#e8eef8] text-xl md:text-2xl font-lora leading-snug mb-4">
-            Extending QKD security to the enterprise edge.
-          </p>
-          <p className="text-gray-400 text-sm leading-relaxed">
-            A security layer between quantum network infrastructure and the
-            devices, applications and authentication systems that need
-            quantum-generated keys in production environments.
-          </p>
-        </motion.div>
+      <div className="flex flex-wrap items-center gap-3">
+        <CtaLink href="/#contact" variant="primary">
+          Partner With Us
+        </CtaLink>
       </div>
 
       <PipelineIllustration />

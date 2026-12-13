@@ -5,7 +5,7 @@ import Section from "./Section";
 
 export default function About() {
   return (
-    <Section id="about" title="About Circuit Labs" narrow>
+    <Section id="about" title="About Circuit Labs">
       <div className="space-y-5 text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed">
         <motion.p
           initial={{ opacity: 0, y: 16 }}

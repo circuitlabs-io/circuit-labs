@@ -3,13 +3,9 @@
 import { motion } from "framer-motion";
 import Header from "./Header";
 import Main from "./Main";
-import About from "./About";
-import QuantumSecurity from "./QuantumSecurity";
 import Expertise from "./Expertise";
-import Industries from "./Industries";
-import Banking from "./Banking";
-import Advisory from "./Advisory";
-import EngineeringWork from "./EngineeringWork";
+import ResearchDevelopment from "./ResearchDevelopment";
+import Team from "./Team";
 import Blog from "./Blog";
 import Footer from "./Footer";
 
@@ -17,14 +13,14 @@ const containerVariants = {
   hidden: {},
   show: {
     transition: {
-      staggerChildren: 0.15,
+      staggerChildren: 0.12,
     },
   },
 };
 
 const sectionVariants = {
-  hidden: { opacity: 0, y: 40 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.7 } },
+  hidden: { opacity: 0, y: 28 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.6 } },
 };
 
 export default function HomeClient() {
@@ -38,43 +34,27 @@ export default function HomeClient() {
         initial="hidden"
         animate="show"
       >
-        <motion.section variants={sectionVariants} className="snap-start">
+        <motion.section variants={sectionVariants}>
           <Main />
         </motion.section>
 
-        <motion.section variants={sectionVariants} className="snap-start">
-          <About />
-        </motion.section>
-
-        <motion.section variants={sectionVariants} className="snap-start">
-          <QuantumSecurity />
-        </motion.section>
-
-        <motion.section variants={sectionVariants} className="snap-start">
+        <motion.section variants={sectionVariants}>
           <Expertise />
         </motion.section>
 
-        <motion.section variants={sectionVariants} className="snap-start">
-          <Industries />
+        <motion.section variants={sectionVariants}>
+          <ResearchDevelopment />
         </motion.section>
 
-        <motion.section variants={sectionVariants} className="snap-start">
-          <Banking />
+        <motion.section variants={sectionVariants}>
+          <Team />
         </motion.section>
 
-        <motion.section variants={sectionVariants} className="snap-start">
-          <Advisory />
-        </motion.section>
-
-        <motion.section variants={sectionVariants} className="snap-start">
-          <EngineeringWork />
-        </motion.section>
-
-        <motion.section variants={sectionVariants} className="snap-start">
+        <motion.section variants={sectionVariants}>
           <Blog />
         </motion.section>
 
-        <motion.section variants={sectionVariants} className="snap-start">
+        <motion.section variants={sectionVariants}>
           <Footer />
         </motion.section>
       </motion.main>

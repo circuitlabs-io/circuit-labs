@@ -10,7 +10,7 @@ const lora = Lora({ subsets: ["latin"], variable: "--font-lora" });
 
 const siteUrl = "https://circuitlabs.io";
 
-const title = "Circuit Labs | Quantum Security, Cryptography & Advanced Engineering";
+const title = "Circuit Labs | Quantum Security, Cryptography & Systems Engineering";
 const description =
   "Circuit Labs develops quantum-security technologies, cryptographic protocols, confidential computing solutions and high-performance distributed systems for enterprises and financial institutions.";
 

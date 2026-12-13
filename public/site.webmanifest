@@ -1,7 +1,7 @@
 {
   "name": "CircuitLabs",
   "short_name": "CircuitLabs", 
-  "description": "Quantum security, cryptography and advanced engineering",
+  "description": "Quantum security, cryptography and systems engineering",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a0c16",

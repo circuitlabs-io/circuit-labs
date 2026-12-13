@@ -10,7 +10,6 @@ type SectionProps = {
   subtitle?: string;
   children: ReactNode;
   className?: string;
-  narrow?: boolean;
 };
 
 export default function Section({
@@ -20,15 +19,14 @@ export default function Section({
   subtitle,
   children,
   className = "",
-  narrow = false,
 }: SectionProps) {
   return (
     <section
       id={id}
-      className={`relative w-full flex flex-col items-center px-6 md:px-12 py-24 bg-[#0a0c16] ${className}`}
+      className={`relative w-full scroll-mt-24 px-6 md:px-12 py-20 md:py-24 bg-[#0a0c16] ${className}`}
     >
-      <div className={`w-full ${narrow ? "max-w-4xl" : "max-w-6xl"}`}>
-        <div className="mb-10 md:mb-14">
+      <div className="mx-auto w-full max-w-6xl">
+        <div className="mb-10 md:mb-12 text-left">
           {label ? (
             <motion.p
               initial={{ opacity: 0, y: -10 }}
@@ -58,7 +56,7 @@ export default function Section({
             </motion.p>
           ) : null}
         </div>
-        {children}
+        <div className="text-left">{children}</div>
       </div>
     </section>
   );

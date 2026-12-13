@@ -19,7 +19,6 @@ export default function Advisory() {
       id="advisory"
       title="Technical Advisory & Research Services"
       subtitle="Navigating the next generation of cryptographic challenges."
-      narrow
     >
       <p className="text-gray-300 text-base md:text-lg leading-relaxed mb-8">
         We help organisations understand emerging security threats, evaluate

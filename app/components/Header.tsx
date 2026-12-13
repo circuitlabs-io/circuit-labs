@@ -8,11 +8,10 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const links = [
-    { href: "/#quantum-security", label: "Quantum Security" },
     { href: "/#expertise", label: "Expertise" },
-    { href: "/#industries", label: "Industries" },
-    { href: "/#work", label: "Our Work" },
-    { href: "/#blog", label: "Research" },
+    { href: "/#rd", label: "R&D" },
+    { href: "/#team", label: "Team" },
+    { href: "/#publications", label: "Publications" },
     { href: "/#contact", label: "Contact" },
   ];
 
@@ -36,7 +35,7 @@ const Header = () => {
           </Link>
         </div>
 
-        <nav className="hidden lg:flex gap-2.5 xl:gap-4 font-orbitron text-xs xl:text-sm">
+        <nav className="hidden lg:flex gap-3 xl:gap-5 font-orbitron text-sm xl:text-base">
           {links.map((link) => (
             <Link
               key={link.href}

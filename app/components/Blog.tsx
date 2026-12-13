@@ -8,11 +8,7 @@ import Section from "./Section";
 
 export default function Blog() {
   return (
-    <Section
-      id="blog"
-      title="Research & Publications"
-      subtitle="Quantum-security research, technical articles, cryptographic analysis and engineering case studies from the Circuit Labs team."
-    >
+    <Section id="publications" title="Publications">
       <div className="flex flex-col gap-6">
         {blogPosts.map((post) => (
           <motion.article
