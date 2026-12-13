@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 280" fill="none" role="img" aria-label="Circuit Labs">
+  <defs>
+    <linearGradient id="circuit-labs-mark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5ee7ff"/>
+      <stop offset="45%" stop-color="#6a8cff"/>
+      <stop offset="100%" stop-color="#e056d8"/>
+    </linearGradient>
+  </defs>
+  <!-- Geometry: circle, vertical axis, arrow head, equator curve -->
+  <g
+    transform="translate(128 148)"
+    stroke="url(#circuit-labs-mark)"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <circle cx="0" cy="0" r="100"/>
+    <line x1="0" y1="100" x2="0" y2="-100"/>
+    <path d="M0 -128 L16 -100 L-16 -100 Z" fill="url(#circuit-labs-mark)" stroke="none"/>
+    <path d="M-100 0 C-58 56, 58 56, 100 0"/>
+  </g>
+</svg>

@@ -24,6 +24,7 @@ export const metadata: Metadata = {
 
   icons: {
     icon: [
+      { url: "/circuit-labs-logo.svg", type: "image/svg+xml" },
       { url: "/favicon.ico", sizes: "any" },
       { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
     ],
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
     description,
     images: [
       {
-        url: "/og-preview.png",
+        url: "/og-preview-v2.png",
         width: 1200,
         height: 630,
         alt: title,
@@ -68,7 +69,7 @@ export const metadata: Metadata = {
     creator: "@circuitlabs",
     title,
     description,
-    images: ["/og-preview.png"],
+    images: ["/og-preview-v2.png"],
   },
 
   other: {
