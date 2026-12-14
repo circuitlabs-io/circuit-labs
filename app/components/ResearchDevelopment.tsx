@@ -18,8 +18,8 @@ const initiatives: Initiative[] = [
 export default function ResearchDevelopment() {
   return (
     <Section
-      id="rd"
-      title="Research & Development"
+      id="products"
+      title="Products"
       subtitle="Our research focuses on quantum security, cryptographic architectures and hardware-backed trust."
     >
       <div className="flex flex-col gap-12 max-w-3xl">

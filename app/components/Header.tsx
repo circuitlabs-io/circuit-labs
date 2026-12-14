@@ -9,7 +9,7 @@ const Header = () => {
 
   const links = [
     { href: "/#expertise", label: "Expertise" },
-    { href: "/#rd", label: "R&D" },
+    { href: "/#products", label: "Products" },
     { href: "/#team", label: "Team" },
     { href: "/#publications", label: "Publications" },
     { href: "/#contact", label: "Contact" },
